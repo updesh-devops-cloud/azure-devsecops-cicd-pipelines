@@ -1,0 +1,7 @@
+name: Azure Multi-Region DevSecOps Pipeline
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
